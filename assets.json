@@ -1,0 +1,8 @@
+{
+  "_comentario": "Coloque os caminhos dos seus arquivos de imagem aqui. Deixe vazio ('') para ignorar o asset.",
+
+  "window_icon":  "assets/autoclicker.png",
+  "logo":         "assets/logo.png",
+  "left_icon":    "assets/mouse_left.png",
+  "click_icon":   "assets/click_type.png"
+}
